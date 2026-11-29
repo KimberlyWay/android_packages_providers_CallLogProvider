@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PixelOS alioth local RU translation; drop once upstream ships one. -->
+<resources>
+    <string name="sharedUserLabel">Системные приложения Android</string>
+    <string name="app_label">Резервное копирование журнала вызовов</string>
+</resources>
